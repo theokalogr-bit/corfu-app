@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+        @theme{
+          --color-primary: #006994;
+          --font--poiret-one: 'Poiret One', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+   <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-(--color-primary) border-b border-gray-700 z-50">
+        <div class="w-full lg:max-w-7xl mx-auto px-4 ">
+            <div class="flex items-center justify-between h-16">
+                <a class="text-white text-3xl font-bold font-(family-name:--font-poiret)" href="">Corfu Guide</a>
+
+                <button id="menuBtn" class="lg:hidden text-white text-2xl">
+                  <span><i class="fa-solid fa-bars"></i></span>          
+                </button>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-10">
+
+                    <div class="relative group">
+                      <button class="text-white text-lg">Το Νησί</button> 
+                      <div class="absolute hidden bg-white mt-2 rounded shadow-lg group-hover:block">
+                        <a class="block w-25 px-4 py-2 hover:bg-gray-200" href="#">Option 1</a>
+                        <a class="block w-25 px-4 py-2 hover:bg-gray-200" href="#">Option 2</a>
+                      </div>
+                    </div>
+
+                    <div class="relative group">
+                      <button class="text-white text-lg">Πολιτισμός</button>
+                        <div class="absolute hidden bg-white mt-2 rounded shadow-lg group-hover:block">
+                            <a class="block w-25 px-4 py-2 hover:bg-gray-200" href="#">Option 1</a>
+                            <a class="block w-25 px-4 py-2 hover:bg-gray-200" href="#">Option 2</a>
+                        </div>
+                    </div>
+
+            
+                    <div class="relative group">
+                      <button class="text-white text-lg">Σημειωματάριο</button>
+                        <div class="absolute hidden bg-white mt-2 rounded shadow-lg group-hover:block">
+                            <a class="block w-25 px-4 py-2 hover:bg-gray-200" href="#">Option 1</a>
+                            <a class="block w-25 px-4 py-2 hover:bg-gray-200" href="#">Option 2</a>
+                            <a class="block w-25 px-4 py-2 hover:bg-gray-200" href="#">Option 3</a>
+                        </div>
+                    </div>
+                    
+                    <a class="text-white text-lg" href="#">Ομιλείται Κερκυραϊκά</a> 
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden lg:hidden pb-4">
+                <a class="block w-full px-4 py-2 text-white hover:bg-gray-700" href="#">Το Νησί</a>
+                <a class="block w-full px-4 py-2 text-white hover:bg-gray-700" href="#">Πολιτισμός</a>
+                <a class="block w-full px-4 py-2 text-white hover:bg-gray-700" href="#">Σημειωματάριο</a>
+                <a class="block w-full px-4 py-2 text-white hover:bg-gray-700" href="#">Ομιλείται Κερκυραϊκά</a>
+            </div>
+        </div>
+    </nav>  
+
+    <!-- Header -->
+    <header class="bg-orange-500 min-h-[50vh] bg-[url('https://picsum.photos/700/400')] flex items-center bg-cover bg-center bg-fixed"> 
+        <div class="w-full lg:max-w-5xl mx-auto text-center px-4 text-black bg-gray-200/50">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 font-bold text-center">Lorem ipsum dolor sit, amet consectetur adipisicing elit.</h1>
+        
+
+            <p class="text-xl font-semibold">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iure, maxime magnam nesciunt officiis quo eligendi nostrum aut, reiciendis animi repudiandae autem, quia minima saepe incidunt libero earum optio assumenda tempora?</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-20">
+        <section class="w-full lg:max-w-5xl mx-auto px-4">
+            <h3 class="text-center text-2xl font-semibold mc-6">Main Content</h3>
+
+            <p class="text-lg text-justify">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iure, maxime magnam nesciunt officiis quo eligendi nostrum aut, reiciendis animi repudiandae autem, quia minima saepe incidunt libero earum optio assumenda tempora?</p>
+        </section>
+        
+    </main>
+
+    <!-- Divider -->
+    <div class="max-w-xs mx-auto border-t-4 border-(--color-primary)"></div>
+
+    <!-- Album -->
+    <section class="mt-20">
+
+      <div class="w-full lg:max-w-6xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div class="relative flex items-center justify-center">
+                    <img class="rounded-xl object-cover" src="https://picsum.photos/300/300" alt="picsum photos">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <a class="text-2xl font-bold text-black text-white bg-gray-200/50" href="">Text 1</a>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-center">
+                    <img class="rounded-xl object-cover" src="https://picsum.photos/300/300" alt="picsum photos">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <a class="text-2xl font-bold text-black text-white bg-gray-200/50" href="">Text 2</a>
+                    </div>
+                </div>
+
+                <div class="relative flex items-center justify-center">
+                    <img class="rounded-xl object-cover" src="https://picsum.photos/300/300" alt="picsum photos">
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <a class="text-2xl font-bold text-black text-white bg-gray-200/50" href="">Text 3</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white mt-20">
+        <div class="w-full lg:max-w-6xl mx-auto px-4 py-12 text-center space-y-4">
+
+            <p class="text-lg">Copyright @Corfu Guide. All rights reserved 2026</p>
+
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. </p>
+
+            <div class="text-3xl">
+                <a class="text-white hover:text-gray-300 mx-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                <a class="text-white hover:text-gray-300 mx-2" href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+<!-- Mobile Menu Script -->
+<script>
+    const btn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    btn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+</script>
+
+</body>
+</html>
